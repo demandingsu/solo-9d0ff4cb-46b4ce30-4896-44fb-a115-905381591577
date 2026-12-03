@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DB_PATH=/data/closures.db
+    volumes:
+      - closures-data:/data
+    restart: unless-stopped
+
+volumes:
+  closures-data:

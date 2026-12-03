@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+closures.db
+data/
+.venv/
